@@ -1,4 +1,4 @@
-# Building llama.cpp with HTP and OpenCL kernnels on WoS
+# Building llama.cpp with HTP and OpenCL kernels on WoS
 
 Dec I don't remember, 2026 · @spaceboom070
 
