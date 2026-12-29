@@ -1,0 +1,6 @@
+$env:ADSP_LIBRARY_PATH      = "C:\llama.cpp\pkg-snapdragon\bin"
+$env:LLAMA_ARG_DEVICE       = "HTP0"
+$env:LLAMA_ARG_N_GPU_LAYERS = "99"
+$env:LLAMA_ARG_UBATCH       = "256"
+$env:LLAMA_SERVER_PATH      = "C:\llama.cpp\pkg-snapdragon\bin\llama-server.exe"
+Start-Process "C:\Users\space\AppData\Local\Unsloth Studio (Desktop)\unsloth-studio.exe"
