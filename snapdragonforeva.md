@@ -1,6 +1,6 @@
 # Building llama.cpp with HTP and OpenCL kernels on WoS
 
-Dec I don't remember, 2026 · @spaceboom070
+Dec 02, 2026 · @spaceboom070
 
 These are instructuions on building llama.cpp with MSVC clang and HTP0 + OpenCL kernels, hence adding NPU and Adreno support for llama.cpp
 Yes I'm aware of GenieX, I use it myself personally for benchmarking but the bundled llama.cpp runtime in GenieX is a plugin, not a normal llama.cpp copy so you can't easily deploy it in other applications without GenieX Serve
