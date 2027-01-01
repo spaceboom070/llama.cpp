@@ -1,4 +1,11 @@
-# llama.cpp
+# llama.cpp with HTP and OpenCL kernels
+Llama.cpp with HTP and OpenCL kernels built in pkg-snapdragon
+This is experimental and not production ready
+If you want to test this build please follow the instructions on snapdragonforeva.md and rebuild llama.cpp on the latest release.  
+**You can't download and use this package because the kernels are test-signed**
+
+# llama.cpp (Forked)
+
 
 ![llama.cpp](https://raw.githubusercontent.com/ggml-org/llama-brand/refs/heads/master/logo/svg/cover/llama-cpp/cover-llama-cpp-dark.svg)
 
